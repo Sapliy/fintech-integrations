@@ -302,7 +302,7 @@ type StripeError struct {
 func (c *Connector) setHeaders(req *http.Request) {
 	req.SetBasicAuth(c.config.APIKey, "")
 	req.Header.Set("Stripe-Version", "2023-10-16")
-	req.Header.Set("User-Agent", "Sapliy-Fintech/1.0")
+	req.Header.Set("User-Agent", "Sapliy/1.0")
 }
 
 // Unused but satisfies potential interface

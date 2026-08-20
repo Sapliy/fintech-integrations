@@ -1,4 +1,4 @@
-module github.com/sapliy/fintech-integrations
+module github.com/sapliy/sapliy-integrations
 
 go 1.21
 

@@ -1,4 +1,4 @@
-name: CI - fintech-integrations
+name: CI - sapliy-integrations
 
 on:
   push:
@@ -16,10 +16,10 @@ jobs:
           go-version: "1.24"
 
       - name: Install dependencies
-        run: cd fintech-integrations && go mod tidy
+        run: cd sapliy-integrations && go mod tidy
 
       - name: Run Tests
-        run: cd fintech-integrations && go test -v ./...
+        run: cd sapliy-integrations && go test -v ./...
 
       - name: Lint
-        run: cd fintech-integrations && go vet ./...
+        run: cd sapliy-integrations && go vet ./...

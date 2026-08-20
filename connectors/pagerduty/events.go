@@ -60,7 +60,7 @@ func (c *Connector) Trigger(ctx context.Context, summary, source, severity strin
 			Timestamp: time.Now().Format(time.RFC3339),
 			Details:   details,
 		},
-		Client: "Fintech Ecosystem",
+		Client: "Sapliy Ecosystem",
 	}
 
 	if err := c.doEventsRequest(ctx, req); err != nil {
@@ -84,7 +84,7 @@ func (c *Connector) Acknowledge(ctx context.Context, dedupKey string) error {
 			// For ack/resolve, it's not strictly required by some clients, but safer to omit or minimal.
 			// Let's provide minimal valid struct to avoid validation errors if strict.
 			Summary:  "Acknowledged via API",
-			Source:   "Fintech Ecosystem",
+			Source:   "Sapliy Ecosystem",
 			Severity: SeverityInfo,
 		},
 	}
@@ -99,7 +99,7 @@ func (c *Connector) Resolve(ctx context.Context, dedupKey string) error {
 		DedupKey:    dedupKey,
 		Payload: Payload{
 			Summary:  "Resolved via API",
-			Source:   "Fintech Ecosystem",
+			Source:   "Sapliy Ecosystem",
 			Severity: SeverityInfo,
 		},
 	}
